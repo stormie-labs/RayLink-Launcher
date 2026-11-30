@@ -1,0 +1,25 @@
+# Internal planning, specifications, and design attachments are private.
+/docs/
+/DESIGN.md
+/NATIVE-LAUNCHER.md
+/PLAN.md
+/SPEC.md
+/MODLOG.md
+
+# Local agent instructions, credentials, and working files.
+/AGENTS.md
+/CLAUDE.md
+/.agents/
+/.claude/
+/.codex/
+/.env
+/.env.*
+!/.env.example
+/temp/
+
+# Public documentation is intentionally tracked (no blanket *.md rule).
+!/README.md
+!/README.ru.md
+!/TERMS.md
+!/THIRD_PARTY_NOTICES.md
+/design/
